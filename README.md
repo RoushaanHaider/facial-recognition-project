@@ -7,7 +7,7 @@
 * Added atomic `gallery.json` writes and validation of gallery vectors on load.
 * Added the missing `DELETE /gallery/{name}` endpoint used by the Remove button.
 * Added the `known` Boolean to recognition results so frontend box colours work.
-* Aligned `artifacts/id\_config.json` with the trained checkpoint threshold (0.6); did not retrain or alter the checkpoint.
+* Aligned `artifacts/id\_config.json` with the trained checkpoint threshold (0.925); did not retrain or alter the checkpoint.
 * Improved Haar detection settings, added overlap suppression and an optional eye-pair heuristic.
 * Added image/video/websocket upload limits and video capture cleanup.
 * Fixed HTTPS WebSocket protocol selection, webcam frame handling, camera cleanup, and thumbnail URL cleanup.
@@ -39,7 +39,7 @@ For webcam use, localhost is supported. On a remote host, browser camera access 
 
 This package fixes the definite software integration bugs and adds conservative checks. It does not mathematically guarantee that Haar detection will never mistake an object for a face. The eye-pair check can also reject genuine faces with profiles, glasses, occlusion or poor lighting. Test with your own representative images.
 
-The checkpoint's threshold is 0.6. The supplied `id\_config.json` had 0.35, while the application had been using the checkpoint's 0.6. This package makes them consistent; it does NOT claim 0.6 is an optimally calibrated threshold for open-set identification. The supplied ROC/verification diagnostics are not sufficient to guarantee unknown-person rejection in a gallery-based identification application. Proper calibration requires labelled known and unknown validation images from the intended deployment conditions.
+The checkpoint's threshold is 0.925. The supplied `id\_config.json` had 0.35, while the application had been using the checkpoint's 0.925. This package makes them consistent; it does NOT claim 0.925 is an optimally calibrated threshold for open-set identification. The supplied ROC/verification diagnostics are not sufficient to guarantee unknown-person rejection in a gallery-based identification application. Proper calibration requires labelled known and unknown validation images from the intended deployment conditions.
 
 ## Recommended acceptance tests
 
