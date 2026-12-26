@@ -1,0 +1,5 @@
+data/
+venv/
+uploads/
+gallery.json
+__pycache__/

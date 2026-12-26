@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+scikit-learn
+opencv-python<5
+matplotlib
+fastapi
+uvicorn[standard]
+python-multipart
