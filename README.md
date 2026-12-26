@@ -48,3 +48,4 @@ The checkpoint's threshold is 0.925. The supplied `id_config.json` had 0.35, whi
 
 ## Rollback
 Keep a copy of your original ZIP. This package writes `gallery.json` and uploaded videos at runtime; those are not included in the source ZIP.
+"# facial-recognition-project" 
